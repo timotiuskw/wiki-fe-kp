@@ -1,4 +1,4 @@
-# 📘 Software Vision Document - Bengkel Koding Web V2
+# 📘 Software Vision Document - Web STI KP
 
 ## Executive Summary
 
